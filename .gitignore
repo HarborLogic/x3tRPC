@@ -53,3 +53,27 @@ dkms.conf
 
 # debug information files
 *.dwo
+/.vs
+
+# Build directories & artifacts
+bin/
+Debug/
+Release/
+x64/
+Win32/
+obj/
+*.iobj
+*.ipdb
+*.tlog/
+*.lastbuildstate
+*.recipe
+*.FileListAbsolute.txt
+*.dt.*.json
+*_linux
+logs/
+test_logs_dir/
+
+# CMake build directories
+build/
+out/
+CMakeUserPresets.json
